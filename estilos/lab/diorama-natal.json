@@ -1,0 +1,8 @@
+{ "_doc": "Diorama de Natal (03/12): noite azul de neve, luzes quentes de janela e pisca-pisca com bloom, grão leve; fundo azul-marinho.",
+  "render": { "sombras": true, "sombra_res": 4096, "ambiente_refletido": 0.12 },
+  "materiais": { "modo": "standard", "texRes": 1024, "filtro": "linear", "saturacao": 1.0 },
+  "luz": { "mult": 1.0 },
+  "neblina": { "cor": "#0b1226" },
+  "pos": { "exposicao": 1.0, "dof": 0.0, "grao": 0.025, "vinheta": 0.4, "saturacao": 1.05, "contraste": 1.06,
+           "tinta": [0.98, 0.99, 1.04], "lift": [0.008, 0.012, 0.026], "aberracao": 0.0, "msaa": 4,
+           "bloom": { "forca": 1.0, "raio": 0.55, "limiar": 0.8 } } }

@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Dioramas — protótipo de jogo</title>
+<link rel="icon" href="data:,">
+<script>window.JOGO_LIVRE = true;</script>
+<script type="importmap">{ "imports": { "three": "../three/build/three.module.js", "three/addons/": "../three/examples/jsm/" } }</script>
+<style>
+html,body{margin:0;height:100%;overflow:hidden;background:#05070b;color:#e8e2d4;font:14px/1.4 system-ui,sans-serif}
+canvas{display:block;width:100vw;height:100vh}
+#carregando{position:fixed;inset:0;display:grid;place-items:center;background:#05070b;transition:opacity .8s}
+#carregando.sai{opacity:0;pointer-events:none}
+#faixa{position:fixed;left:50%;top:7%;transform:translateX(-50%);font:600 26px/1.2 Georgia,serif;letter-spacing:.06em;text-shadow:0 2px 12px #000;opacity:0;transition:opacity .6s;white-space:nowrap}
+#faixa.on{opacity:1}
+#ajuda{position:fixed;left:14px;bottom:12px;opacity:.75;font-size:13px;text-shadow:0 1px 4px #000}
+#modo{position:fixed;right:14px;bottom:12px;opacity:.85;font-size:13px;text-shadow:0 1px 4px #000}
+.rotulo{position:fixed;transform:translate(-50%,-100%);font:600 15px Georgia,serif;text-shadow:0 2px 8px #000;pointer-events:none;opacity:0;transition:opacity .4s;white-space:nowrap;text-align:center}
+.rotulo.aqui{color:#ffd27a}
+.rotulo small{display:block;font:12px system-ui;opacity:.9}
+#erro{position:fixed;inset:10px;color:#f88;white-space:pre-wrap;font:12px monospace}
+</style>
+</head>
+<body>
+<canvas id="c"></canvas>
+<div id="carregando">Montando os dioramas…</div>
+<div id="faixa"></div>
+<div id="ajuda">WASD / setas: andar · Shift: correr · M ou roda do mouse: mapa</div>
+<div id="modo"></div>
+<script type="module" src="./jogo.js"></script>
+</body>
+</html>
